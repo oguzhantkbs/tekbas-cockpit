@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Tekbaş Cockpit Pro</string>
+    <string name="default_vehicle_name">Tekbaş Kokpit</string>
+    <string name="nav_cockpit">Kokpit</string>
+    <string name="nav_media">Medya</string>
+    <string name="nav_apps">Uygulamalar</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="gps_waiting">GPS Sinyali Bekleniyor</string>
+    <string name="gps_permission_needed">Hız için Konum İzni Ver</string>
+    <string name="gps_active">GPS Aktif</string>
+    <string name="open_navigation">Navigasyon</string>
+    <string name="open_dialer">Telefon</string>
+    <string name="add_audio_track">Ses Dosyası Ekle</string>
+    <string name="no_apps_found">Uygun uygulama bulunamadı</string>
+</resources>
